@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="Dialogue"
+    targetNamespace="http://tempuri.org/Dialogue.xsd"
+    elementFormDefault="qualified"
+    xmlns="http://tempuri.org/Dialogue.xsd"
+    xmlns:mstns="http://tempuri.org/Dialogue.xsd"
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+	xmlns:lang="http://tempuri.org/Language.xsd"
+>
+	<xs:import namespace="http://tempuri.org/Language.xsd" schemaLocation="Language.xsd"/>
+
+	<xs:complexType name="Type_Node">
+		<xs:sequence>
+			<xs:element name="OptionList" type="Type_Options" minOccurs="0" maxOccurs="1"></xs:element>
+			<xs:element name="Line" type="xs:string" minOccurs="0" maxOccurs="1"></xs:element>
+		</xs:sequence>
+
+		<xs:attribute name ="id" type="xs:ID" use="required"></xs:attribute>
+		<xs:attribute name="character" type="xs:string" use="required"></xs:attribute>
+		<xs:attribute name="type" use="required">
+			<xs:simpleType>
+				<xs:restriction base="xs:string">
+					<xs:enumeration value="sentence"/>
+					<xs:enumeration value="option"/>
+				</xs:restriction>
+			</xs:simpleType>
+		</xs:attribute>
+		<xs:attribute name ="next" type="xs:IDREFS" use="optional"></xs:attribute>		
+	</xs:complexType>
+	
+	
+
+	<xs:complexType name="Type_Options">
+		<xs:sequence>
+			<xs:element name="Option" type="Type_Node" minOccurs="0" maxOccurs="6"></xs:element>
+		</xs:sequence>
+		<xs:attribute name ="next" type="xs:IDREFS" use="optional"></xs:attribute>
+	</xs:complexType>
+
+	<xs:complexType name ="Type_Dialogue">
+		<xs:sequence>
+			<xs:element name ="Node" type="Type_Node" minOccurs="0" maxOccurs="unbounded"></xs:element>
+		</xs:sequence>
+		<xs:attribute name="id" type="xs:ID" use="required"></xs:attribute>
+		<xs:attribute name="lang" type="lang:Type_Language" use="required"></xs:attribute>
+	</xs:complexType>
+	
+	
+	<xs:element name ="Dialogues">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="Dialogue" type="Type_Dialogue" minOccurs="0" maxOccurs="unbounded"></xs:element>
+			</xs:sequence>
+		</xs:complexType>	
+	</xs:element>
+
+
+</xs:schema>

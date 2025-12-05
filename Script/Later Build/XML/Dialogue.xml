@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<Dialogues 
+	xmlns="http://tempuri.org/Dialogue.xsd"		  
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://tempuri.org/Dialogue.xsd Dialogue.xsd">
+
+	<Dialogue id="Dialog1" lang="English">
+		<Node id="Node1" character="player" type="sentence" next="Node2">
+			<Line>Hello</Line>
+		</Node>
+
+		<Node id="Node2" character="player" type="sentence" >
+			<Line>Hello world</Line>
+		</Node>
+	</Dialogue>
+	
+	
+
+	<Dialogue id="Burn" lang="English">
+		<Node id="BurnState1" character="player" type="sentence">
+			<Line>No, It's hot</Line>
+		</Node>
+
+		<Node id="BurnState2" character="player" type="sentence">
+			<Line>I think i shouldn't touch it</Line>
+		</Node>
+
+		<Node id="BurnState3" character="player" type="sentence">
+			<Line>Nope, I don't wanna burn my hand</Line>
+		</Node>
+	</Dialogue>
+
+	<Dialogue id="Taste" lang="English">
+		<Node id="Good" character="player" type="sentence">
+			<Line>It taste good</Line>
+		</Node>
+
+		<Node id="Good1" character="player" type="sentence">
+			<Line>It taste good</Line>
+		</Node>
+
+		<Node id="Good2" character="player" type="sentence">
+			<Line>It taste good</Line>
+		</Node>
+	</Dialogue>
+</Dialogues>

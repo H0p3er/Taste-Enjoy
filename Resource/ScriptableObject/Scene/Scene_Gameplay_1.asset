@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da02156640b2ca9439343f770909e6b8, type: 3}
+  m_Name: Scene_Gameplay_1
+  m_EditorClassIdentifier: 
+  scene: 2
+  _instance: {fileID: 102900000, guid: 9570d9d54b477914194f5179c957d137, type: 3}
+  _nextScene:
+  - {fileID: 11400000, guid: 2786c71df30204342849e159aeed764c, type: 2}
+  - {fileID: 11400000, guid: e05d0ffab4b972e4e899f3c332a01ccc, type: 2}
+  _priority: 1

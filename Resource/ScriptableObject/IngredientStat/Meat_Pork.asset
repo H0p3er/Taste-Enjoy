@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 371c2e836b128f84e86cda18103cda9d, type: 3}
+  m_Name: Meat_Pork
+  m_EditorClassIdentifier: 
+  prefab: {fileID: 0}
+  ingredientName: Pork
+  _id: 0
+  _volume:
+    value: 0
+  _ingredientType: 2
+  _cookableData:
+    cookingTime: 0
+  sfxAddress: 
+  _flavorSO: {fileID: 11400000, guid: 3acfebc73544f7447aee0a086b81c344, type: 2}
+  changeStateTime: 0
+  state: []
+  meatName: 

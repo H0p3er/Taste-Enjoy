@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: deeccbbbe4f292649b893dfad0a27ce1, type: 3}
+  m_Name: Recipe_Fried Potato
+  m_EditorClassIdentifier: 
+  _recipeName: Fried Potato
+  _ingredient:
+    _list:
+    - _identify:
+        _identify: Potato
+        _type: 4
+      _flavor:
+        flavors: []
+      _volume:
+        value: 1
+      _cookableData:
+        cookingTime: 0
+    - _identify:
+        _identify: Oil
+        _type: 1
+      _flavor:
+        flavors: []
+      _volume:
+        value: 1
+      _cookableData:
+        cookingTime: 0
+  _flavor:
+    flavors:
+    - _tasteName: Sweet
+      _value: 0.1
+    - _tasteName: Salty
+      _value: 0.1

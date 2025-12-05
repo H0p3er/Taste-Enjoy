@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7ef3e8f7bb0c0f4f9c9d63126465c56, type: 3}
+  m_Name: Audio Manager Ver 1.0
+  m_EditorClassIdentifier: 
+  _audioMixer: {fileID: 24100000, guid: 467f93cec74b9dc41b02b1a716f1fa9c, type: 2}
